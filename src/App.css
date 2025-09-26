@@ -1,0 +1,93 @@
+:root {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color: #37352f;
+  background-color: #ffffff;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.app {
+  font-family: inherit;
+  overflow: hidden;
+}
+
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* macOS-like styling */
+.note-list {
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+.note-editor {
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+button {
+  transition: all 0.2s ease;
+}
+
+input:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.5);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color: #ffffff;
+    background-color: #191919;
+  }
+
+  .note-list,
+  .note-editor {
+    background-color: #2d2d2d;
+    color: #ffffff;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #3d3d3d;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #5d5d5d;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #7d7d7d;
+  }
+}
